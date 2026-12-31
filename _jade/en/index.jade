@@ -46,7 +46,8 @@ block content
                                 include ../components/svg/close.svg
 
             //- section#new-version-section 📣 Apache ECharts 5.6 is out! See <a href='#{host}/handbook/#{ecWWWLang}/basics/release-note/5-6-0?ref=banner' target='_blank'>what's new</a>
-            section#new-version-section 📣 Apache ECharts 6.1 is out! See <a href='#{host}/#{ecWWWLang}/changelog.html#v6-1-0' target='_blank'>changelog</a>
+            //- section#new-version-section 📣 Apache ECharts 6.1 is out! See <a href='#{host}/#{ecWWWLang}/changelog.html#v6-1-0' target='_blank'>changelog</a>
+            section#new-version-section.new-year.hidden-confetti(title="Click for a surprise!") Happy New Year 2027! 🎉
 
             //- section#events-section
             //-     .container
@@ -171,3 +172,4 @@ block extra_js
         };
     script(src='#{cdn3rdRoot.lazyloadJS}')
     script(src='#{cdnPayRoot}/#{ecWWWLang}/js/index.js?_v_=#{homeVersion}')
+    script(src='#{cdnPayRoot}/#{ecWWWLang}/js/confetti.js?_v_=#{homeVersion}')

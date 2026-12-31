@@ -266,8 +266,11 @@ body {
         margin-bottom: 120px;
         position: relative;
         z-index: 100;
-
         color: black;
+
+        &.hidden-confetti {
+            cursor: pointer;
+        }
 
         a {
             font-weight: bold;
